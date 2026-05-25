@@ -1,0 +1,10 @@
+{
+  "id": "custom-window-title",
+  "name": "Custom Window Title",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Sets the Obsidian desktop window title to \"Vault · Note\" so you can tell vaults and notes apart at a glance.",
+  "author": "oiler",
+  "authorUrl": "https://github.com/oiler",
+  "isDesktopOnly": true
+}
